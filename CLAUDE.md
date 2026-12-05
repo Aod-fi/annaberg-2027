@@ -1,7 +1,7 @@
 # CLAUDE.md – Projekt „Annaberg 2027“
 
 Diese Datei ist das Projektgedächtnis für Claude Code. Sie wird bei jedem Start gelesen.
-Stand: 04.12.2026 (App-Version 1.6.6). Bitte bei wichtigen Entscheidungen aktuell halten (Abschnitt „Entscheidungslog“).
+Stand: 05.12.2026 (App-Version 1.7). Bitte bei wichtigen Entscheidungen aktuell halten (Abschnitt „Entscheidungslog“).
 
 ## Arbeitsweise mit Uwe (verbindlich)
 - Sprache: Deutsch.
@@ -85,7 +85,7 @@ Wanderurlaub in **Annaberg im Lammertal** (Annaberg-Lungötz, Salzburger Land, �
 ### Versionierung
 - Versionsnummer + „Was ist neu“ stehen im JSON `versionen` (neueste zuerst) und werden in der Übersicht angezeigt.
 - Bei jeder Veröffentlichung mit sichtbarer Änderung: neuen Eintrag oben in `versionen` (Nummer x.y, Datum, 1–3 Punkte in Gruppen-Sprache), committen, Git-Tag `vx.y` setzen und mit pushen (`git push origin main --tags`). Kleine Inhaltskorrekturen ohne neue Funktion: zweite Stelle hochzählen; neue Bereiche/Funktionen: ebenfalls zweite Stelle; großer Umbau (z. B. Stufe 2 Supabase): 2.0.
-- Bisher: 1.0 erste Version · 1.1 Icon/Karte/Ortstaxe · 1.2 Programm · 1.3 Filter/Route/Wetter · 1.4 Übersicht + Versionierung · 1.5 Direktlinks zu allen Unterkünften · 1.6 drei weitere Unterkünfte + Faktencheck · 1.6.1 Wochenpreise, Verfügbarkeit, drei weitere Unterkünfte · 1.6.2 Neuprüfung 11.11.2026 · 1.6.3 Neuprüfung 19.11.2026 (Obweghof → Superior-FeWo St. Martin) · 1.6.4 Neuprüfung 25.11.2026 · 1.6.5 Neuprüfung 30.11.2026 · 1.6.6 Schipplegg → Mühlebnerhof Ramsau (Inhaltsstände ohne neue Funktion: dritte Stelle, so von Uwe gewünscht).
+- Bisher: 1.0 erste Version · 1.1 Icon/Karte/Ortstaxe · 1.2 Programm · 1.3 Filter/Route/Wetter · 1.4 Übersicht + Versionierung · 1.5 Direktlinks zu allen Unterkünften · 1.6 drei weitere Unterkünfte + Faktencheck · 1.6.1 Wochenpreise, Verfügbarkeit, drei weitere Unterkünfte · 1.6.2 Neuprüfung 11.11.2026 · 1.6.3 Neuprüfung 19.11.2026 (Obweghof → Superior-FeWo St. Martin) · 1.6.4 Neuprüfung 25.11.2026 · 1.6.5 Neuprüfung 30.11.2026 · 1.7 ausgeschiedene Unterkünfte durchgestrichen sichtbar, Schipplegg → Mühlebnerhof Ramsau (1.6.6 wurde nie veröffentlicht und ging in 1.7 auf) (Inhaltsstände ohne neue Funktion: dritte Stelle, so von Uwe gewünscht).
 
 ### Grundregeln
 - **Keine sensiblen Daten** auf der Seite oder im Repo: keine Buchungsnummern, Adressen der gebuchten Unterkunft, Telefonnummern, Zugangsdaten.
@@ -120,7 +120,7 @@ Wanderurlaub in **Annaberg im Lammertal** (Annaberg-Lungötz, Salzburger Land, �
 ## Nächste Schritte
 1. ✓ Erledigt 30.10.2026: Repo `Aod-fi/annaberg-2027`, live unter https://aod-fi.github.io/annaberg-2027/
 2. ✓ Erledigt 30.10.2026: Link in die WhatsApp-Gruppe, Umfrage zu den Unterkünften.
-3. ✓ Erledigt 30.10.2026: Programm-Tab, Filter, Route zum Start, Wetter, Übersicht, Versionierung (aktuell Version 1.6.6).
+3. ✓ Erledigt 30.10.2026: Programm-Tab, Filter, Route zum Start, Wetter, Übersicht, Versionierung (aktuell Version 1.7).
 4. ✓ Erledigt 30.10.2026: Direktlinks zu allen Inseraten (1.5), drei weitere Unterkünfte + Faktencheck (1.6).
 5. Gruppe über die 9 Optionen abstimmen lassen, dann Vermieteranfragen an die Favoriten.
 6. Danach weiter mit einem Punkt aus „Offene Punkte“ – Uwe entscheidet, womit (neuer Thread).
@@ -145,3 +145,4 @@ Wanderurlaub in **Annaberg im Lammertal** (Annaberg-Lungötz, Salzburger Land, �
 - 25.11.2026: Neuprüfung: 8 laut Portal frei, Schipplegg nicht prüfbar (nie als „frei“ zählen). Superior-FeWo St. Martin 1.449 € (vorher 1.418 €), Rest unverändert. Die Angabe „alle 9 frei“ in 1.6.2 war falsch und wurde korrigiert.
 - 30.11.2026: Neuprüfung: 8 laut Portal frei, Schipplegg nicht prüfbar; Superior-FeWo St. Martin jetzt 1.646 € (steigt seit 19.11.), Rest unverändert. Veröffentlichen nur nach Uwes OK.
 - 04.12.2026: Neuprüfung: Schipplegg-Inserat (und die zwei anderen HRS-Wohnungen 161141/161142) offline, leitet auf die Annaberg-Übersicht → ersetzt durch Appartement Mühlebnerhof, Ramsau (ferienwohnungen.de/d/19732730, 2 SZ, 2 Bäder, 1.666 €, 9,1/21, Hund erlaubt, ca. 48 Min.). Verworfen: Hideaway St. Martin (1.731 € + Hund 25 €/Nacht), Ramsau 4-SZ (2.944 €). Superior St. Martin 1.641 €. Jetzt 9 Optionen, alle laut Portal frei.
+- 05.12.2026: Ausgeschiedene Unterkünfte bleiben in `unterkuenfte` mit Feld `"weg": "Grund (Stand Datum)"` und erscheinen durchgestrichen unter „Nicht mehr verfügbar“ (nicht in Karte, Umfrage, Optionszählung). `ohneHund` nur noch für Häuser ohne Hundeerlaubnis. Uwe hat für Datenprüfungen mit „direkt veröffentlichen“ das OK gegeben – gilt nur, wenn er es im jeweiligen Auftrag sagt.

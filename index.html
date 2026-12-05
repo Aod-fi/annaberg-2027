@@ -58,6 +58,10 @@ h2{font-size:19px;margin:20px 0 8px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0;box-shadow:var(--shadow)}
 .card h3{margin:0 0 2px;font-size:18px;line-height:1.3}
 .rank{display:inline-block;background:var(--accent);color:var(--accent-ink);border-radius:8px;font-size:12px;font-weight:600;padding:1px 8px;margin-bottom:6px}
+.card.weg{opacity:.65}
+.card.weg h3{text-decoration:line-through}
+.rank.weg{background:var(--bad)}
+.weg-grund{color:var(--bad);font-size:14.5px;margin:6px 0}
 .where{color:var(--muted);font-size:14px;margin-bottom:10px}
 .price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:10px 0}
 .price b{font-size:20px}
@@ -139,6 +143,7 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
     <p class="note" id="stand"></p>
     <p class="note" id="taxe"></p>
     <div id="cards"></div>
+    <div id="weg"></div>
 
     <div class="card">
       <h3>Abstimmen</h3>
@@ -154,7 +159,7 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       <div class="plus" id="plus"></div>
     </div>
 
-    <h2>Geprüft und ausgeschieden</h2>
+    <h2>Geprüft, aber ohne Hund</h2>
     <div class="card"><ul class="excluded" id="excluded"></ul></div>
   </section>
 
@@ -203,7 +208,7 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       "quelle": ["Open-Meteo (Wetterarchiv und Vorhersage, CC BY 4.0)", "https://open-meteo.com/"]
     },
     "facts": ["Sa 11.–Sa 18.09.2027", "7 Nächte", "4 Personen + Golden Retriever", "2 Autos", "Budget 1.000–2.000 €"],
-    "stand": "Stand 04.12.2026 · Wochenpreise für 4 Personen laut Portal am 11.–18.09.2027, nichts ist reserviert. Der endgültige Preis kommt mit der Buchung oder Anfrage."
+    "stand": "Stand 05.12.2026 · Wochenpreise für 4 Personen laut Portal am 11.–18.09.2027, nichts ist reserviert. Der endgültige Preis kommt mit der Buchung oder Anfrage."
   },
   "uebersicht": {
     "einleitung": "Hier planen wir zusammen unsere Wanderwoche im Lammertal. Schau dir Unterkünfte und Programm an – abgestimmt wird vorerst in unserer WhatsApp-Gruppe. Tipp: Seite zum Home-Bildschirm hinzufügen.",
@@ -225,11 +230,12 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
   },
   "versionen": [
     {
-      "nr": "1.6.6",
-      "datum": "04.12.2026",
+      "nr": "1.7",
+      "datum": "05.12.2026",
       "neu": [
-        "Haus Schipplegg ist offline – ersetzt durch das Appartement Mühlebnerhof in Ramsau (frei, 1.666 €)",
-        "Alle anderen 8 Unterkünfte sind laut Portal weiter frei, Preise praktisch unverändert"
+        "Nicht mehr verfügbare Unterkünfte bleiben durchgestrichen in der Liste stehen, mit Grund",
+        "Haus Schipplegg ist offline – neu dabei: Appartement Mühlebnerhof in Ramsau (frei, 1.666 €)",
+        "Alle 9 Unterkünfte laut Portal frei am 11.–18.09.2027 (Stand 05.12.2026)"
       ]
     },
     {
@@ -369,7 +375,7 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       "bewertung": "9,8/10 (12 Bewertungen)",
       "kurz": "Urig-rustikales Bauernhaus (im Inserat „Almliesl Lung“), ca. 120 m², ruhige Alleinlage auf einer Anhöhe mit Blick aufs Tennengebirge. Kachelofen, alte Holzdielen, Saunahütte im Garten.",
       "checks": [
-        ["ok", "Frei am 11.–18.09.2027 (Stand 04.12.2026)"],
+        ["ok", "Frei am 11.–18.09.2027 (Stand 05.12.2026)"],
         ["ok", "Hunde willkommen (Hunde-Inserat)"],
         ["ok", "4 Schlafzimmer: Zweibettzimmer, 2× Doppelzimmer, 1× Doppelbett + Stockbett – jeder ein eigenes Zimmer"],
         ["ok", "2 Bäder mit Dusche + WC (je eins pro Etage)"],
@@ -394,7 +400,7 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       "bewertung": "10/10 (1 Bewertung, Sept. 2026, auf ferienwohnungen.de)",
       "kurz": "Holzchalet, 90 m², in einer Anlage mit Hallenbad, Sauna, Café und Minimarkt. Laut Inserat ca. 500 m zum Lift (Donnerkogelbahn).",
       "checks": [
-        ["ok", "Frei am 11.–18.09.2027 (Stand 04.12.2026)"],
+        ["ok", "Frei am 11.–18.09.2027 (Stand 05.12.2026)"],
         ["ok", "Hunde erlaubt"],
         ["ok", "3 Schlafzimmer: 2× Doppelbett, 1× zwei Einzelbetten"],
         ["ok", "2 Bäder (Dusche/WC + zweites Bad)"],
@@ -419,7 +425,7 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       "bewertung": "9,6/10 (11 Bewertungen)",
       "kurz": "138 m², 4 Schlafzimmer, eigene finnische Sauna im Bad – plus Hallenbad und Sauna der Anlage.",
       "checks": [
-        ["ok", "Frei am 11.–18.09.2027 (Stand 04.12.2026)"],
+        ["ok", "Frei am 11.–18.09.2027 (Stand 05.12.2026)"],
         ["ok", "Hunde willkommen (Hunde-Inserat)"],
         ["ok", "4 Schlafzimmer: 3× Doppelbett, 1× Doppelbett + Stockbett – jeder ein eigenes Zimmer"],
         ["ok", "2 Bäder + separates WC"],
@@ -467,7 +473,7 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       "bewertung": "noch keine Bewertungen auf dem Portal",
       "kurz": "Großes altes Bauernhaus, 180 m², mit Kachelofen und Schwedenofen, Wohnküche und eigenem Esszimmer. Großes Grundstück, Hofladen des Eigentümers, Gasthäuser zu Fuß erreichbar.",
       "checks": [
-        ["ok", "Frei am 11.–18.09.2027 (Stand 04.12.2026)"],
+        ["ok", "Frei am 11.–18.09.2027 (Stand 05.12.2026)"],
         ["ok", "Haustiere willkommen, bis zu 3 Hunde"],
         ["ok", "5 Schlafzimmer mit Doppelbett – jeder ein eigenes Zimmer"],
         ["ok", "2 Bäder mit Dusche + 3 separate WCs"],
@@ -492,7 +498,7 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       "bewertung": "9,2/10 (6 Bewertungen, über Booking.com)",
       "kurz": "100 m² Ferienwohnung mit Garten, Terrasse und Balkon. 3 Schlafzimmer mit je einem großen Doppelbett, eins davon zusätzlich mit Einzelbett.",
       "checks": [
-        ["ok", "Frei am 11.–18.09.2027 (Stand 04.12.2026)"],
+        ["ok", "Frei am 11.–18.09.2027 (Stand 05.12.2026)"],
         ["ok", "Haustiere erlaubt"],
         ["ok", "3 Schlafzimmer, eins davon mit zusätzlichem Einzelbett"],
         ["ok", "2 Bäder, extra WC"],
@@ -517,7 +523,7 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       "bewertung": "9,6/10 (12 Bewertungen, über Booking.com)",
       "kurz": "125 m² Ferienwohnung mit Balkon und Berg- und Gartenblick. 3 Schlafzimmer mit je einem großen Doppelbett, dazu ein Schlafsofa.",
       "checks": [
-        ["ok", "Frei am 11.–18.09.2027 (Stand 04.12.2026)"],
+        ["ok", "Frei am 11.–18.09.2027 (Stand 05.12.2026)"],
         ["ok", "Haustiere erlaubt"],
         ["ok", "3 Schlafzimmer – eigene Zimmer möglich"],
         ["ok", "2 Bäder"],
@@ -542,7 +548,7 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       "bewertung": "9,5/10 (172 Bewertungen)",
       "kurz": "Moderne Ferienwohnung, 53 m², in einer Anlage von Alps Resorts mit gemeinsamem Infinity-Pool und Sauna. 2 Schlafzimmer mit Boxspring-Doppelbett, eins davon zusätzlich mit Einzelbett.",
       "checks": [
-        ["ok", "Frei am 11.–18.09.2027 (Stand 04.12.2026)"],
+        ["ok", "Frei am 11.–18.09.2027 (Stand 05.12.2026)"],
         ["q", "Hunde auf Anfrage willkommen (gegen Gebühr)"],
         ["ok", "2 Schlafzimmer, eins mit zusätzlichem Einzelbett"],
         ["ok", "2 Bäder mit Dusche + WC"],
@@ -567,7 +573,7 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       "bewertung": "9,1/10 (21 Bewertungen, über Booking.com)",
       "kurz": "90 m² Ferienwohnung auf einem Hof mit Bergblick, Balkon und Garten. 2 Schlafzimmer, eins mit großem Doppelbett und Einzelbett, eins mit großem Doppelbett. Nah an den Ramsauer Klettersteigen.",
       "checks": [
-        ["ok", "Frei am 11.–18.09.2027 (Stand 04.12.2026)"],
+        ["ok", "Frei am 11.–18.09.2027 (Stand 05.12.2026)"],
         ["ok", "Haustiere erlaubt"],
         ["ok", "2 Schlafzimmer, eins mit zusätzlichem Einzelbett"],
         ["ok", "2 Bäder"],
@@ -580,12 +586,12 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       "contra": ["Am weitesten weg: ca. 37 km bis Annaberg", "Wohnung statt Haus", "Buchung läuft über Booking.com, Nebenkosten im Inserat nicht genannt"],
       "link": "https://www.ferienwohnungen.de/d/19732730",
       "linkText": "Zum Inserat (ferienwohnungen.de)"
-    }
+    },
+    {"id": "schipplegg", "name": "Haus Schipplegg, Ferienwohnung 1", "ort": "Annaberg, absolute Alleinlage auf 950 m, ca. 3 km vom Ort", "kurz": "65 m² Ferienwohnung am Waldrand am Fuß der Bischofsmütze, ca. 700 m zur Donnerkogelbahn, Wanderungen direkt ab Haus.", "link": "https://www.ferienhausmiete.de/161143.htm", "linkText": "Zum Inserat (ferienhausmiete.de)", "weg": "Inserat ist offline (Stand 04.12.2026)"},
+    {"id": "obweghof-abtenau", "name": "Obweghof Abtenau, Apartment mit Bergblick", "ort": "Abtenau, Bauernhof am Ortsrand, ca. 20 Min. Fahrt nach Annaberg", "kurz": "75 m² Ferienwohnung auf einem Hof mit Garten und Bergblick. 2 Schlafzimmer mit je einem großen Doppelbett und einem Einzelbett, 2 Bäder, Schlafsofa im Wohnraum.", "link": "https://www.ferienwohnungen.de/d/49292513", "linkText": "Zum Inserat (ferienwohnungen.de)", "weg": "Für 11.–18.09.2027 nicht mehr verfügbar (Stand 19.11.2026)"},
+    {"id": "richlegghof-filzmoos", "name": "Richlegghof, Appartement im Holzblockhaus", "ort": "Filzmoos-Neuberg, Bauernhof oberhalb des Orts, ca. 30 Min. Fahrt nach Annaberg", "kurz": "60 m² Appartement auf einem Bauernhof mit Blick auf die Bischofsmütze. 2 Schlafzimmer, jedes mit eigener Dusche/WC, Balkon. Wanderungen direkt ab Hof.", "link": "https://www.ferienhausmiete.de/17544.htm", "linkText": "Zum Inserat (ferienhausmiete.de)", "weg": "Für 11.–18.09.2027 belegt, laut Kalender 05.–14.09. (Stand 04.11.2026)"}
   ],
   "ohneHund": [
-    ["Haus Schipplegg, Ferienwohnung 1", "Inserat ist offline (Stand 04.12.2026)", "https://www.ferienhausmiete.de/161143.htm"],
-    ["Obweghof Abtenau, Apartment mit Bergblick", "am 11.–18.09.2027 nicht mehr verfügbar (Stand 19.11.2026)", "https://www.ferienwohnungen.de/d/49292513"],
-    ["Richlegghof, Appartement im Holzblockhaus (Filzmoos)", "am 11.–18.09.2027 belegt (laut Kalender 05.–14.09.)", "https://www.ferienhausmiete.de/17544.htm"],
     ["Haus Dolomitenblick (Alpendorf)", "4,9/5 bei 32 Bewertungen, Zweibettzimmer, eingezäunter Garten – leider keine Haustiere", "https://www.ferienhausmiete.de/174583.htm"],
     ["Chalet Alpenstern", "Holzblockhaus mit Sauna und Dampfbad – keine Haustiere", "https://www.ferienhausmiete.de/59462.htm"],
     ["Chalet Rosa Maria", "4 Schlafzimmer, Sauna, Bad + separates WC – keine Haustiere", "https://www.ferienhausmiete.de/413768.htm"],
@@ -855,7 +861,9 @@ $('#taxe').innerHTML = esc(DATA.kurtaxe.hinweis) + ' Quellen: ' +
   DATA.kurtaxe.quellen.map(([t, l]) => `<a href="${esc(l)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(', ');
 
 const icon = {ok:'✓', q:'?', no:'✗'};
-$('#cards').innerHTML = DATA.unterkuenfte.map((u, i) => {
+// Ausgeschiedene Unterkünfte (Feld "weg") bleiben durchgestrichen sichtbar, zählen aber nicht als Option
+const AKTIV = DATA.unterkuenfte.filter(u => !u.weg), WEG = DATA.unterkuenfte.filter(u => u.weg);
+$('#cards').innerHTML = AKTIV.map((u, i) => {
   const taxe = DATA.kurtaxe.proPersonNacht * persons * nights;
   const price = u.woche
     ? `<b>${eur(u.woche)} für unsere Woche</b><span>${esc(u.wocheInfo)}</span>`
@@ -877,6 +885,13 @@ $('#cards').innerHTML = DATA.unterkuenfte.map((u, i) => {
   </article>`;
 }).join('');
 
+$('#weg').innerHTML = WEG.length ? `<h2>Nicht mehr verfügbar</h2>` + WEG.map(u => `<article class="card weg">
+    <span class="rank weg">Ausgeschieden</span>
+    <h3>${esc(u.name)}</h3>
+    <div class="where">${esc(u.ort)}</div>
+    <div class="weg-grund">${esc(u.weg)}</div>
+    <div class="actions"><a class="btn" href="${esc(u.link)}" target="_blank" rel="noopener">${esc(u.linkText)}</a></div>
+  </article>`).join('') : '';
 $('#excluded').innerHTML = DATA.ohneHund.map(([n, t, l]) =>
   `<li><a href="${esc(l)}" target="_blank" rel="noopener">${esc(n)}</a> – ${esc(t)}</li>`).join('');
 $('#rahmen').innerHTML = DATA.rahmen.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('');
@@ -994,7 +1009,7 @@ $('#anstehend').innerHTML = U.anstehend.map(([done, t]) => `<li class="${done ? 
 const progAnzahl = P.abschnitte.reduce((n, a) => n + a.items.length, 0);
 const kurz = P.abschnitte.map(a => `${a.items.length} ${kurzTitel[a.id] || a.titel}`).join(', ');
 $('#tiles').innerHTML = [
-  ['unterkunft', '🏠', 'Unterkunft', `${DATA.unterkuenfte.length} Optionen · ${U.unterkunftStatus}`],
+  ['unterkunft', '🏠', 'Unterkunft', `${AKTIV.length} Optionen · ${U.unterkunftStatus}`],
   ['programm', '🥾', 'Programm', `${progAnzahl} Vorschläge: ${kurz}`],
   ['karte', '🗺️', 'Karte', 'Unterkünfte und Programm auf einen Blick'],
   ['programm', '🌤️', 'Wetter', `Mitte September meist ${Math.round(W.klima.minSchnitt)}–${Math.round(W.klima.maxSchnitt)} °C`]
@@ -1014,7 +1029,7 @@ async function copyText(text){
   catch { prompt('Zum Kopieren markieren:', text); }
 }
 $('#copyPoll').addEventListener('click', () => copyText('Unterkunft Annaberg 2027 – welche gefällt euch?\n' +
-  DATA.unterkuenfte.map((u, i) => `Option ${i + 1}: ${u.name}`).join('\n')));
+  AKTIV.map((u, i) => `Option ${i + 1}: ${u.name}`).join('\n')));
 document.querySelectorAll('[data-poll]').forEach(b => b.addEventListener('click', () => {
   const a = P.abschnitte.find(x => x.id === b.dataset.poll);
   copyText(`Annaberg 2027 – ${a.frage}\n` + a.items.map(it => it.name).join('\n'));
@@ -1049,7 +1064,7 @@ function initMap(){
   }).addTo(map);
   const bounds = [];
   const unterkunftLayer = L.layerGroup();
-  DATA.unterkuenfte.forEach((u, i) => {
+  AKTIV.forEach((u, i) => {
     if (u.lageUngefaehr) L.circle([u.lat, u.lng], {radius: 350, color: '#2f5d50', weight: 1, fillOpacity: .15, interactive: false}).addTo(unterkunftLayer);
     const pin = L.divIcon({className: 'num-pin', html: String(i + 1), iconSize: [28, 28], iconAnchor: [14, 14], popupAnchor: [0, -12]});
     const m = L.marker([u.lat, u.lng], {icon: pin, title: 'Option ' + (i + 1)});
