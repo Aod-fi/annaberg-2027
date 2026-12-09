@@ -58,6 +58,12 @@ h2{font-size:19px;margin:20px 0 8px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0;box-shadow:var(--shadow)}
 .card h3{margin:0 0 2px;font-size:18px;line-height:1.3}
 .rank{display:inline-block;background:var(--accent);color:var(--accent-ink);border-radius:8px;font-size:12px;font-weight:600;padding:1px 8px;margin-bottom:6px}
+.card.gebucht{border:2px solid var(--ok)}
+.rank.gebucht{background:var(--ok)}
+.kosten{width:100%;border-collapse:collapse;margin:10px 0;font-size:14.5px}
+.kosten td{padding:5px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.kosten td:last-child{text-align:right;white-space:nowrap;padding-left:10px;font-weight:600;width:1%}
+#vorauswahl>summary{font-weight:600;font-size:16px}
 .card.weg{opacity:.65}
 .card.weg h3{text-decoration:line-through}
 .rank.weg{background:var(--bad)}
@@ -139,13 +145,16 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
   </section>
 
   <section id="tab-unterkunft">
-    <h2>Unterkunft – Vorauswahl</h2>
+    <h2 id="u-titel">Unterkunft – Vorauswahl</h2>
+    <div id="gebucht"></div>
+    <div id="vorauswahl">
     <p class="note" id="stand"></p>
     <p class="note" id="taxe"></p>
     <div id="cards"></div>
     <div id="weg"></div>
+    </div>
 
-    <div class="card">
+    <div class="card" id="abstimmen">
       <h3>Abstimmen</h3>
       <p class="note">Bis die Abstimmung hier in der App läuft, stimmen wir per WhatsApp-Umfrage ab. Mit dem Button kopierst du die Optionen und legst in der Gruppe eine Umfrage an (mehrere Antworten erlauben).</p>
       <div class="actions"><button class="btn primary" id="copyPoll">Umfrage-Optionen kopieren</button></div>
@@ -211,11 +220,19 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
     "stand": "Stand 09.12.2026 · Wochenpreise für 4 Personen laut Portal am 11.–18.09.2027, nichts ist reserviert. Der endgültige Preis kommt mit der Buchung oder Anfrage."
   },
   "uebersicht": {
-    "einleitung": "Hier planen wir zusammen unsere Wanderwoche im Lammertal. Schau dir Unterkünfte und Programm an – abgestimmt wird vorerst in unserer WhatsApp-Gruppe. Tipp: Seite zum Home-Bildschirm hinzufügen.",
+    "einleitung": "Hier planen wir zusammen unsere Wanderwoche im Lammertal. Die Unterkunft steht – jetzt geht es ans Programm, abgestimmt wird in unserer WhatsApp-Gruppe. Tipp: Seite zum Home-Bildschirm hinzufügen.",
     "anstehend": [
       [
+        true,
+        "Unterkunft gebucht: Bauernhaus über Promberg (Anzahlung bezahlt)"
+      ],
+      [
         false,
-        "In der WhatsApp-Umfrage über die Unterkunft abstimmen"
+        "Kostenaufteilung klären – Restzahlung 750,40 € ist bis 12.08.2027 fällig"
+      ],
+      [
+        false,
+        "Beim Vermieter fragen: Platz für 2 Autos? Darf der Hund ein paar Stunden allein bleiben?"
       ],
       [
         false,
@@ -226,9 +243,17 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
         "Planungsseite online und in der Gruppe geteilt"
       ]
     ],
-    "unterkunftStatus": "Vorauswahl, noch nicht gebucht"
+    "unterkunftStatus": "gebucht"
   },
   "versionen": [
+    {
+      "nr": "1.8",
+      "datum": "09.12.2026",
+      "neu": [
+        "Unterkunft gebucht: Bauernhaus über Promberg, mit Kosten und Zahlungsterminen",
+        "Die übrige Vorauswahl ist eingeklappt, „Was gerade ansteht“ ist neu"
+      ]
+    },
     {
       "nr": "1.7.2",
       "datum": "09.12.2026",
@@ -383,6 +408,19 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       "id": "bauernhaus-promberg",
       "name": "Bauernhaus über Promberg",
       "ort": "Annaberg-Lungötz, Alleinlage oberhalb Ortsteil Promberg",
+      "gebucht": {
+        "datum": "09.12.2026",
+        "kosten": [
+          ["Miete 11.–18.09.2027, 4 Personen", "938 €"],
+          ["Servicepauschale Almliesl", "29 €"],
+          ["davon Anzahlung – bezahlt", "216,60 €"],
+          ["Restzahlung bis 12.08.2027", "750,40 €"],
+          ["Vor Ort: Reinigung 120 €, Hund 105 €, Bettwäsche 48 €, Ortstaxe, Sauna-Strom", "ca. 410 €"],
+          ["Gesamt grob", "ca. 1.375 €"],
+          ["pro Person grob", "ca. 345 €"]
+        ],
+        "hinweis": "Kaution 200 € vor Ort. Zufahrt: die letzten 250 m sind steil (im Winter Schneeketten nötig)."
+      },
       "lat": 47.4970, "lng": 13.4145, "lageUngefaehr": true,
       "ab": 134,
       "woche": 938,
@@ -390,8 +428,8 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
       "bewertung": "4,9/5 (10 Bewertungen bei Almliesl), 9,8/10 (12 bei ferienwohnungen.de)",
       "kurz": "Urig-rustikales Bauernhaus (im Inserat „Almliesl Lung“), ca. 120 m², ruhige Alleinlage auf einer Anhöhe mit Blick aufs Tennengebirge. Kachelofen, alte Holzdielen, Saunahütte im Garten.",
       "checks": [
-        ["ok", "Frei am 11.–18.09.2027 (Stand 09.12.2026)"],
-        ["ok", "Hunde willkommen (Hunde-Inserat)"],
+        ["ok", "Gebucht am 09.12.2026 für 11.–18.09.2027"],
+        ["ok", "Hunde willkommen (max. 2)"],
         ["ok", "4 Schlafzimmer: Zweibettzimmer, 2× Doppelzimmer, 1× Doppelbett + Stockbett – jeder ein eigenes Zimmer"],
         ["ok", "2 Bäder mit Dusche + WC (je eins pro Etage)"],
         ["ok", "Küche mit Geschirrspüler, Essbereich für 10"],
@@ -399,7 +437,7 @@ button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--acc
         ["q", "Hund allein im Haus erlaubt? nachfragen"]
       ],
       "plus": ["eingezäunter Garten", "Panorama-Baumhaussauna", "Kachelofen", "Grill", "Alleinlage", "kostenlos stornierbar (bis auf Bearbeitungsgebühr)"],
-      "fragen": ["Wochenpreis 11.–18.09.2027 inkl. Endreinigung, Hundegebühr, Ortstaxe?", "Platz für 2 Autos?", "Darf der Hund einige Stunden allein im Haus bleiben?", "Wie weit ist der nächste Supermarkt?"],
+      "fragen": ["Platz für 2 Autos?", "Darf der Hund einige Stunden allein im Haus bleiben?", "Wie weit ist der nächste Supermarkt?"],
       "contra": ["Für 10 Personen ausgelegt – für uns viel Platz, ggf. höherer Grundpreis", "Kein WLAN (laut Gästebewertung), Handyempfang gut", "Laut Inserat zusätzlich: Endreinigung 120 €, Hund 15 €/Nacht, Bettwäsche 12 €/Set, Servicepauschale 29 €, Kaution 200 €, Sauna-Strom nach Zähler"],
       "link": "https://www.almliesl.com/de/huetten-haeuser/unterkuenfte/AT2/f28b4ff4-7edd-44e8-89ea-c446dec2a2d5/almliesl-lung-495",
       "linkText": "Zum Inserat (direkt bei Almliesl)"
@@ -878,19 +916,20 @@ $('#taxe').innerHTML = esc(DATA.kurtaxe.hinweis) + ' Quellen: ' +
 const icon = {ok:'✓', q:'?', no:'✗'};
 // Ausgeschiedene Unterkünfte (Feld "weg") bleiben durchgestrichen sichtbar, zählen aber nicht als Option
 const AKTIV = DATA.unterkuenfte.filter(u => !u.weg), WEG = DATA.unterkuenfte.filter(u => u.weg);
-$('#cards').innerHTML = AKTIV.map((u, i) => {
+function karte(u, i) {
   const taxe = DATA.kurtaxe.proPersonNacht * persons * nights;
   const price = u.woche
     ? `<b>${eur(u.woche)} für unsere Woche</b><span>${esc(u.wocheInfo)}</span>`
     : u.ab
     ? `<b>ab ${u.ab} € / Nacht</b><span>≈ ${eur(u.ab * nights + taxe)} pro Woche (Miete + Ortstaxe), ohne Reinigung &amp; Hund</span>`
     : `<b>Preis auf Anfrage</b>`;
-  return `<article class="card" id="u-${esc(u.id)}">
-    <span class="rank">Option ${i + 1}</span>
+  const g = u.gebucht;
+  return `<article class="card${g ? ' gebucht' : ''}" id="u-${esc(u.id)}">
+    <span class="rank${g ? ' gebucht' : ''}">${g ? 'Gebucht ✓' : 'Option ' + (i + 1)}</span>
     <h3>${esc(u.name)}</h3>
     <div class="where">${esc(u.ort)} · ${esc(u.bewertung)}</div>
     <div>${esc(u.kurz)}</div>
-    <div class="price">${price}</div>
+    ${g ? `<table class="kosten">${g.kosten.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')}</table><p class="note">${esc(g.hinweis)}</p>` : `<div class="price">${price}</div>`}
     <ul class="checks">${u.checks.map(([s, t]) => `<li class="${s}"><i>${icon[s]}</i>${esc(t)}</li>`).join('')}</ul>
     <div class="plus">${u.plus.map(p => `<span class="chip">${esc(p)}</span>`).join('')}</div>
     <details><summary>Nachteile</summary><ul>${u.contra.map(c => `<li>${esc(c)}</li>`).join('')}</ul></details>
@@ -898,7 +937,20 @@ $('#cards').innerHTML = AKTIV.map((u, i) => {
     <div class="actions"><a class="btn primary" href="${esc(u.link)}" target="_blank" rel="noopener">${esc(u.linkText)}</a>
       <button class="btn" data-map="${esc(u.id)}">Auf Karte zeigen</button></div>
   </article>`;
-}).join('');
+}
+// Ist eine Unterkunft gebucht, steht sie oben; die Vorauswahl bleibt eingeklappt darunter
+const GEBUCHT = AKTIV.find(u => u.gebucht);
+$('#cards').innerHTML = AKTIV.filter(u => u !== GEBUCHT).map((u, i) => karte(u, GEBUCHT ? i + 1 : i)).join('');
+if (GEBUCHT) {
+  $('#u-titel').textContent = 'Unsere Unterkunft';
+  $('#gebucht').innerHTML = karte(GEBUCHT, 0);
+  const v = $('#vorauswahl'), d = document.createElement('details');
+  d.id = 'vorauswahl';
+  d.innerHTML = `<summary>Unsere Vorauswahl (${AKTIV.length - 1} weitere Optionen)</summary>`;
+  while (v.firstChild) d.appendChild(v.firstChild);
+  v.replaceWith(d);
+  $('#abstimmen').remove();
+}
 
 $('#weg').innerHTML = WEG.length ? `<h2>Nicht mehr verfügbar</h2>` + WEG.map(u => `<article class="card weg">
     <span class="rank weg">Ausgeschieden</span>
@@ -1024,7 +1076,7 @@ $('#anstehend').innerHTML = U.anstehend.map(([done, t]) => `<li class="${done ? 
 const progAnzahl = P.abschnitte.reduce((n, a) => n + a.items.length, 0);
 const kurz = P.abschnitte.map(a => `${a.items.length} ${kurzTitel[a.id] || a.titel}`).join(', ');
 $('#tiles').innerHTML = [
-  ['unterkunft', '🏠', 'Unterkunft', `${AKTIV.length} Optionen · ${U.unterkunftStatus}`],
+  ['unterkunft', '🏠', 'Unterkunft', GEBUCHT ? `Gebucht ✓ ${GEBUCHT.name}` : `${AKTIV.length} Optionen · ${U.unterkunftStatus}`],
   ['programm', '🥾', 'Programm', `${progAnzahl} Vorschläge: ${kurz}`],
   ['karte', '🗺️', 'Karte', 'Unterkünfte und Programm auf einen Blick'],
   ['programm', '🌤️', 'Wetter', `Mitte September meist ${Math.round(W.klima.minSchnitt)}–${Math.round(W.klima.maxSchnitt)} °C`]
@@ -1043,7 +1095,7 @@ async function copyText(text){
   try { await navigator.clipboard.writeText(text); toast('Kopiert – jetzt in WhatsApp einfügen'); }
   catch { prompt('Zum Kopieren markieren:', text); }
 }
-$('#copyPoll').addEventListener('click', () => copyText('Unterkunft Annaberg 2027 – welche gefällt euch?\n' +
+$('#copyPoll') && $('#copyPoll').addEventListener('click', () => copyText('Unterkunft Annaberg 2027 – welche gefällt euch?\n' +
   AKTIV.map((u, i) => `Option ${i + 1}: ${u.name}`).join('\n')));
 document.querySelectorAll('[data-poll]').forEach(b => b.addEventListener('click', () => {
   const a = P.abschnitte.find(x => x.id === b.dataset.poll);

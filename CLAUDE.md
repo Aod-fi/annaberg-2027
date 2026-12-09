@@ -1,7 +1,7 @@
 # CLAUDE.md – Projekt „Annaberg 2027“
 
 Diese Datei ist das Projektgedächtnis für Claude Code. Sie wird bei jedem Start gelesen.
-Stand: 09.12.2026 (App-Version 1.7.2). Bitte bei wichtigen Entscheidungen aktuell halten (Abschnitt „Entscheidungslog“).
+Stand: 09.12.2026 (App-Version 1.8). Bitte bei wichtigen Entscheidungen aktuell halten (Abschnitt „Entscheidungslog“).
 
 ## Arbeitsweise mit Uwe (verbindlich)
 - Sprache: Deutsch.
@@ -120,7 +120,7 @@ Wanderurlaub in **Annaberg im Lammertal** (Annaberg-Lungötz, Salzburger Land, �
 ## Nächste Schritte
 1. ✓ Erledigt 30.10.2026: Repo `Aod-fi/annaberg-2027`, live unter https://aod-fi.github.io/annaberg-2027/
 2. ✓ Erledigt 30.10.2026: Link in die WhatsApp-Gruppe, Umfrage zu den Unterkünften.
-3. ✓ Erledigt 30.10.2026: Programm-Tab, Filter, Route zum Start, Wetter, Übersicht, Versionierung (aktuell Version 1.7.2).
+3. ✓ Erledigt 30.10.2026: Programm-Tab, Filter, Route zum Start, Wetter, Übersicht, Versionierung (aktuell Version 1.8).
 4. ✓ Erledigt 30.10.2026: Direktlinks zu allen Inseraten (1.5), drei weitere Unterkünfte + Faktencheck (1.6).
 5. Gruppe über die 9 Optionen abstimmen lassen, dann Vermieteranfragen an die Favoriten.
 6. Danach weiter mit einem Punkt aus „Offene Punkte“ – Uwe entscheidet, womit (neuer Thread).
@@ -149,4 +149,5 @@ Wanderurlaub in **Annaberg im Lammertal** (Annaberg-Lungötz, Salzburger Land, �
 - 09.12.2026: Neuprüfung (1.7.1): alle 9 laut Portal frei, Superior St. Martin 1.637 €, Rest unverändert, Bergfried-Kalender Stand 29.11.2026. Durchgestrichene Anzeige gab es schon seit 1.7.
 - 09.12.2026 (1.7.2): Bauernhaus Promberg direkt bei Almliesl 938 € (11.–18.09.2027, 4 Erw.) statt 1.093 € über ferienwohnungen.de; Quelle: von Uwe gespeicherte Almliesl-Seite (PDF). Extras laut Almliesl: Reinigung 120 € (Mai–Okt), Hund 15 €/Nacht, Bettwäsche 12 €/Set, Servicepauschale 29 €, Kaution 200 €, Sauna-Strom nach Zähler; kostenlos stornierbar bis auf Bearbeitungsgebühr. Link jetzt https://www.almliesl.com/de/huetten-haeuser/unterkuenfte/AT2/f28b4ff4-7edd-44e8-89ea-c446dec2a2d5/almliesl-lung-495 (Preis erscheint erst nach Datumsauswahl). Bei Almliesl-Häusern künftig auch den Direktpreis prüfen.
 - 09.12.2026 (1.7.2, Direktpreise): Alps Resorts direkt https://booking.alps-resorts.com (Detailseiten mit `?FRMEntrada=11/09/2027&FRMSalida=18/09/2027&FRMAdultos=4`): gleiche Preise wie ferienwohnungen.de (#75 1.161 €, #91 1.832 €, St. Martin 396575: 1.637 € flexibel / 1.502 € nicht erstattbar), Ortstaxe inklusive, extra Reinigung 170/190/110 €, Bettwäsche 14,90 €/P., Hund 18 €/Nacht (St. Martin 25 €), kostenlos stornierbar bis 28.08.2027. Bauernhaus Lammertal bei huetten.com (rt18656, Preisliste, kein Kalender): Almherbst ab 11.09.2027 bis 4 Pers. 990 €/Woche + 50 €/P. Nebenkosten + Hund 30 € + Ortstaxe 3,50 €. Mühlebnerhof: Direktpreis online nicht gefunden (steiermark.com lädt nicht). Schoberhof: Stayz sagt „keine Haustiere“, Booking.com „erlaubt“ – offen. Filzmoos 125 m²: nur Booking.com.
-- 09.12.2026: **GEBUCHT: Option 1, Bauernhaus über Promberg (Almliesl LUNG-495)**, 11.–18.09.2027, 4 Personen, direkt bei Almliesl. Miete 938 € + Servicepauschale 29 € = 967 €; Anzahlung 216,60 € bezahlt, Rest 750,40 € fällig bis 12.08.2027. Vor Ort zusätzlich: Reinigung 120 €, Hund 15 €/Nacht, Bettwäsche & Handtücher 12 €/Set, Ortstaxe, Strom nach Zähler (Sauna), Kaution 200 €. Storno bis 3 Monate vor Anreise (11.06.2027) nur 190 € Bearbeitungsgebühr, danach 40/70/90/100 %. Buchungsnummer, Adressen, Bankdaten nur im PDF, **nie** auf die Seite oder ins Repo. Wöchentliche Unterkunfts-Neuprüfung entfällt.
+- 09.12.2026: **GEBUCHT: Option 1, Bauernhaus über Promberg (Almliesl LUNG-495)**, 11.–18.09.2027, 4 Personen, direkt bei Almliesl. Miete 938 € + Servicepauschale 29 € = 967 €; Anzahlung 216,60 € bezahlt, Rest 750,40 € fällig bis 12.08.2027. Vor Ort zusätzlich: Reinigung 120 €, Hund 15 €/Nacht, Bettwäsche & Handtücher 12 €/Set, Ortstaxe, Strom nach Zähler (Sauna), Kaution 200 €. Storno bis 3 Monate vor Anreise (11.06.2027) laut Bestätigung 190 € Bearbeitungsgebühr (Uwe meinte 29 € – das ist die Servicepauschale; ggf. bei Almliesl klären), danach 40/70/90/100 %. Buchungsnummer, Adressen, Bankdaten nur im PDF, **nie** auf die Seite oder ins Repo. Wöchentliche Unterkunfts-Neuprüfung entfällt.
+- 09.12.2026 (1.8): App zeigt die gebuchte Unterkunft oben (Feld `gebucht` mit `kosten`-Tabelle und `hinweis`), Vorauswahl eingeklappt, Abstimm-Karte ausgeblendet. Stornobedingungen bewusst nicht in der App.
