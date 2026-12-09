@@ -1,7 +1,7 @@
 # CLAUDE.md – Projekt „Annaberg 2027“
 
 Diese Datei ist das Projektgedächtnis für Claude Code. Sie wird bei jedem Start gelesen.
-Stand: 09.12.2026 (App-Version 1.7.1). Bitte bei wichtigen Entscheidungen aktuell halten (Abschnitt „Entscheidungslog“).
+Stand: 09.12.2026 (App-Version 1.7.2). Bitte bei wichtigen Entscheidungen aktuell halten (Abschnitt „Entscheidungslog“).
 
 ## Arbeitsweise mit Uwe (verbindlich)
 - Sprache: Deutsch.
@@ -120,7 +120,7 @@ Wanderurlaub in **Annaberg im Lammertal** (Annaberg-Lungötz, Salzburger Land, �
 ## Nächste Schritte
 1. ✓ Erledigt 30.10.2026: Repo `Aod-fi/annaberg-2027`, live unter https://aod-fi.github.io/annaberg-2027/
 2. ✓ Erledigt 30.10.2026: Link in die WhatsApp-Gruppe, Umfrage zu den Unterkünften.
-3. ✓ Erledigt 30.10.2026: Programm-Tab, Filter, Route zum Start, Wetter, Übersicht, Versionierung (aktuell Version 1.7.1).
+3. ✓ Erledigt 30.10.2026: Programm-Tab, Filter, Route zum Start, Wetter, Übersicht, Versionierung (aktuell Version 1.7.2).
 4. ✓ Erledigt 30.10.2026: Direktlinks zu allen Inseraten (1.5), drei weitere Unterkünfte + Faktencheck (1.6).
 5. Gruppe über die 9 Optionen abstimmen lassen, dann Vermieteranfragen an die Favoriten.
 6. Danach weiter mit einem Punkt aus „Offene Punkte“ – Uwe entscheidet, womit (neuer Thread).
@@ -147,3 +147,4 @@ Wanderurlaub in **Annaberg im Lammertal** (Annaberg-Lungötz, Salzburger Land, �
 - 04.12.2026: Neuprüfung: Schipplegg-Inserat (und die zwei anderen HRS-Wohnungen 161141/161142) offline, leitet auf die Annaberg-Übersicht → ersetzt durch Appartement Mühlebnerhof, Ramsau (ferienwohnungen.de/d/19732730, 2 SZ, 2 Bäder, 1.666 €, 9,1/21, Hund erlaubt, ca. 48 Min.). Verworfen: Hideaway St. Martin (1.731 € + Hund 25 €/Nacht), Ramsau 4-SZ (2.944 €). Superior St. Martin 1.641 €. Jetzt 9 Optionen, alle laut Portal frei.
 - 05.12.2026: Ausgeschiedene Unterkünfte bleiben in `unterkuenfte` mit Feld `"weg": "Grund (Stand Datum)"` und erscheinen durchgestrichen unter „Nicht mehr verfügbar“ (nicht in Karte, Umfrage, Optionszählung). `ohneHund` nur noch für Häuser ohne Hundeerlaubnis. Uwe hat für Datenprüfungen mit „direkt veröffentlichen“ das OK gegeben – gilt nur, wenn er es im jeweiligen Auftrag sagt.
 - 09.12.2026: Neuprüfung (1.7.1): alle 9 laut Portal frei, Superior St. Martin 1.637 €, Rest unverändert, Bergfried-Kalender Stand 29.11.2026. Durchgestrichene Anzeige gab es schon seit 1.7.
+- 09.12.2026 (1.7.2): Bauernhaus Promberg direkt bei Almliesl 938 € (11.–18.09.2027, 4 Erw.) statt 1.093 € über ferienwohnungen.de; Quelle: von Uwe gespeicherte Almliesl-Seite (PDF). Extras laut Almliesl: Reinigung 120 € (Mai–Okt), Hund 15 €/Nacht, Bettwäsche 12 €/Set, Servicepauschale 29 €, Kaution 200 €, Sauna-Strom nach Zähler; kostenlos stornierbar bis auf Bearbeitungsgebühr. Link jetzt https://www.almliesl.com/de/huetten-haeuser/unterkuenfte/AT2/f28b4ff4-7edd-44e8-89ea-c446dec2a2d5/almliesl-lung-495 (Preis erscheint erst nach Datumsauswahl). Bei Almliesl-Häusern künftig auch den Direktpreis prüfen.
